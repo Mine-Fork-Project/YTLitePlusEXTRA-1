@@ -4,7 +4,11 @@
 Telegram Bot: @eeveedecrypterbot   ||  [https://armconverter.com](https://armconverter.com/decryptedappstore/us/youtube)     ||      [https://decrypt.day](https://decrypt.day/search?q=youtube)
 
 https://filebin.net/e6qa15lldboqjgwk 27/11/26 Expire
-OR use https://catbox.moe/ keep files FOREVER
+OR use https://catbox.moe/ (Uploaded 30/11/26) keep files FOREVER
+
+[youtube-20.21.6-iOS15](https://files.catbox.moe/026nln.ipa)
+[youtube-21.33.6-iOS16](https://files.catbox.moe/mree09.ipa)
+
 
 YT 21.47.6 [Since v20.22.1 require iOS 16+, so v20.21.6 for iOS15] https://github.com/diarrhea3/YTLiteDiarrhea
 
@@ -12,6 +16,7 @@ YT 21.47.6 [Since v20.22.1 require iOS 16+, so v20.21.6 for iOS15] https://githu
 iOS 16 base, 21.33.6
 iOS 17+ base, 21.39.4
 ```
+
 **[Implemented tweaks:](https://github.com/AppropriateNet2928/YTLitePlusRenewed#implemented-tweaks)**
 ```
 https://github.com/Mark02-2012/YTPlaybackFix
