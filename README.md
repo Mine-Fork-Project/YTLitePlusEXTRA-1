@@ -33,7 +33,7 @@ Infuse 8.5.11
 
 Facebook 588.1.0
 
-Messenger 588.0.0
+Messenger 589.0.0
 
 Spotify 9.2.4
 
