@@ -31,7 +31,7 @@ YTM 9.47.2 [v8.20.4 for iOS15]
 
 Infuse 8.5.11
 
-Facebook 588.1.0
+Facebook 589.0.0
 
 Messenger 589.0.0
 
