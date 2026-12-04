@@ -35,7 +35,7 @@ Facebook 589.0.0
 
 Messenger 589.0.0
 
-Spotify 9.2.4
+Spotify 9.2.6
 
 =============
 <img width="1448" height="322" alt="image" src="https://github.com/user-attachments/assets/8ea6a4a8-7508-46fb-be80-f79370be16ae" />
