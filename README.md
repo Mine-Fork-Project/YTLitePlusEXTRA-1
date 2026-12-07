@@ -12,7 +12,7 @@ OR use https://catbox.moe/ (Uploaded 30/11/26) keep files FOREVER
 [youtube-21.33.6-iOS16](https://files.catbox.moe/mree09.ipa)
 
 
-YT 21.47.6 [Since v20.22.1 require iOS 16+, so v20.21.6 for iOS15] https://github.com/diarrhea3/YTLiteDiarrhea
+YT 21.49.5 [Since v20.22.1 require iOS 16+, so v20.21.6 for iOS15] https://github.com/diarrhea3/YTLiteDiarrhea
 
 ```
 iOS 16 base, 21.33.6
@@ -25,7 +25,7 @@ https://github.com/Mark02-2012/YTPlaybackFix
 It simply works by reloading the video every time the "something went wrong" error appears, so you only see a small black screen for a maximum of one second.
 ```
 
-YTM 9.47.2 [v8.20.4 for iOS15]
+YTM 9.49.2 [v8.20.4 for iOS15]
 
 **https://dvntm.com**
 
