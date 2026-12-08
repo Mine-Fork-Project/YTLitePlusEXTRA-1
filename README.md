@@ -29,7 +29,7 @@ YTM 9.49.2 [v8.20.4 for iOS15]
 
 **https://dvntm.com**
 
-Infuse 8.5.11
+Infuse 8.5.12
 
 Facebook 589.0.0
 
