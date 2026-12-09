@@ -1,7 +1,7 @@
 <p align="center">
   *After downloading recommend delete the release to avoid any problems with Go.ogle*
 
-Telegram Bot: @eeveedecrypterbot   ||  [https://armconverter.com](https://armconverter.com/decryptedappstore/us/youtube)     ||      [https://decrypt.day](https://decrypt.day/search?q=youtube)
+Telegram Bot: @eeveedecrypterbot   ||  [https://armconverter.com](https://armconverter.com/store/us/facebook)     ||      [https://decrypt.day](https://decrypt.day/search?q=youtube)
 
 https://filebin.net/nuch97f7g33jnl8n 10/12/26 Expire
 
