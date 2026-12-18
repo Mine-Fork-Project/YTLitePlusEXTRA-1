@@ -31,11 +31,11 @@ YTM 9.50.2 [v8.20.4 for iOS15]
 
 Infuse 8.5.12
 
-Facebook 590.1.0
+Facebook 591.0.0
 
-Messenger 590.0.0
+Messenger 591.0.0
 
-Spotify 9.2.8
+Spotify 9.2.10
 
 =============
 <img width="1448" height="322" alt="image" src="https://github.com/user-attachments/assets/8ea6a4a8-7508-46fb-be80-f79370be16ae" />
