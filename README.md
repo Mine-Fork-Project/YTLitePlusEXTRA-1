@@ -12,7 +12,7 @@ OR use https://catbox.moe/ (Uploaded 30/11/26) keep files FOREVER
 [youtube-21.33.6-iOS16](https://files.catbox.moe/mree09.ipa)
 
 
-YT 21.50.4 [Since v20.22.1 require iOS 16+, so v20.21.6 for iOS15] https://github.com/diarrhea3/YTLiteDiarrhea
+YT 21.51.1 [Since v20.22.1 require iOS 16+, so v20.21.6 for iOS15] https://github.com/diarrhea3/YTLiteDiarrhea
 
 ```
 iOS 16 base, 21.33.6
@@ -29,7 +29,7 @@ YTM 9.51.1 [v8.20.4 for iOS15]
 
 **https://dvntm.com**
 
-Infuse 8.5.12
+Infuse 8.5.13
 
 Facebook 591.0.0
 
